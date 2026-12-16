@@ -1,0 +1,41 @@
+Instansi: skenario 7-9 tahun, M = Rp6000, n = 6, G = 3
+  Makanan Pokok  x=1: Beras SPHP Medium 50 g     w =   601  p = 24.170
+  Makanan Pokok  x=2: Beras SPHP Medium 100 g    w =  1202  p = 48.340
+  Lauk Hewani    x=1: Daging Ayam Ras 100 g      w =  3408  p = 40.961
+  Lauk Hewani    x=2: Telur Ayam Ras 60 g        w =  1592  p = 23.931
+  Sayur          x=1: Kangkung 75 g              w =   903  p = 11.021
+  Sayur          x=2: Kangkung 150 g             w =  1805  p = 22.041
+
+Jejak runut-balik (simpul, keputusan, C, C+sisa_min, P, batas atas, aksi):
+   (2, 'x1=1: Beras SPHP Medium 50 g', 601, 3096, 24.17, 87.173, 'lanjut')
+   (3, 'x2=1: Daging Ayam Ras 100 g', 4009, 4912, 65.131, 87.173, 'lanjut')
+   (4, 'x3=1: Kangkung 75 g', 4912, 4912, 76.152, 76.152, 'lanjut')
+   (4, '', '', '', '', '', 'daun: solusi baru, P* = 76.152')
+   (5, 'x3=2: Kangkung 150 g', 5814, 5814, 87.173, 87.173, 'lanjut  [P*=76.152]')
+   (5, '', '', '', '', '', 'daun: solusi baru, P* = 87.173')
+   (6, 'x2=2: Telur Ayam Ras 60 g', 2193, 3096, 48.101, 70.142, 'mati (B2)  [P*=87.173]')
+   (7, 'x1=2: Beras SPHP Medium 100 g', 1202, 3697, 48.34, 111.343, 'lanjut  [P*=87.173]')
+   (8, 'x2=1: Daging Ayam Ras 100 g', 4610, 5513, 89.301, 111.343, 'lanjut  [P*=87.173]')
+   (9, 'x3=1: Kangkung 75 g', 5513, 5513, 100.322, 100.322, 'lanjut  [P*=87.173]')
+   (9, '', '', '', '', '', 'daun: solusi baru, P* = 100.322')
+   (10, 'x3=2: Kangkung 150 g', 6415, 6415, 111.343, 111.343, 'mati (B1)  [P*=100.322]')
+   (11, 'x2=2: Telur Ayam Ras 60 g', 2794, 3697, 72.271, 94.312, 'mati (B2)  [P*=100.322]')
+Solusi runut-balik: ['Beras SPHP Medium 100 g', 'Daging Ayam Ras 100 g', 'Kangkung 75 g'] biaya = 5513, skor = 100.322 {'generated': 11, 'killed_B1': 1, 'killed_B2': 2, 'leaves': 3}
+Tanpa B2 (hanya kelayakan): {'generated': 15, 'killed_B1': 1, 'killed_B2': 0, 'leaves': 7} skor = 100.322
+
+Algoritma tim pada instansi yang sama:
+  Greedy by Profit  : ['Beras SPHP Medium 100 g', 'Daging Ayam Ras 100 g', 'Kangkung 75 g'], biaya = 5513, skor = 100.322, gap = 0.00%, langkah = sort 6 bahan + pindai <= 6
+  Greedy by Weight  : ['Beras SPHP Medium 50 g', 'Telur Ayam Ras 60 g', 'Kangkung 75 g'], biaya = 3096, skor = 59.122, gap = 41.07%, langkah = sort 6 bahan + pindai <= 6
+  Greedy by Density : ['Beras SPHP Medium 100 g', 'Telur Ayam Ras 60 g', 'Kangkung 150 g'], biaya = 4599, skor = 94.312, gap = 5.99%, langkah = sort 6 bahan + pindai <= 6
+  Program Dinamis u=1  : ['Beras SPHP Medium 100 g', 'Daging Ayam Ras 100 g', 'Kangkung 75 g'], biaya = 5513, skor = 100.322, W = 6000, sel tabel = 18003, relaksasi = 26495
+  Program Dinamis u=500: ['Beras SPHP Medium 100 g', 'Daging Ayam Ras 100 g', 'Kangkung 75 g'], biaya = 5513, skor = 100.322, W = 12, sel tabel = 39, relaksasi = 56
+  Exhaustive: skor = 100.322, kombinasi = 8
+
+Waktu rata-rata (mikrodetik, satu instansi):
+  runut-balik      : 13.6
+  Greedy by Density: 5.9
+  PD u=1           : 1834.1
+
+Perbandingan pada data riil penuh (5 kelompok, 59 bahan-porsi, M = Rp8.000):
+  ruang solusi = 126720 kombinasi; runut-balik membangkitkan 3349 simpul (45 daun), skor = 169.700, waktu = 0.9 ms
+  PD u=1: skor = 169.700, sel = 40005, relaksasi = 375921

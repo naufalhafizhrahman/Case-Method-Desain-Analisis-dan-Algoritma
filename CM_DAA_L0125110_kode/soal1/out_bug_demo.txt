@@ -1,0 +1,4 @@
+Kesalahan 1 (baris 8)  Q, K=11: RuntimeError: perulangan tak berhenti (i=0, j=11, mid=0 terus berulang)
+Kesalahan 2 (baris 4)  A=[7], K=7: ZeroDivisionError: integer division or modulo by zero
+Kesalahan 2 (baris 4)  A=[5,5,5], K=5: ZeroDivisionError: integer division or modulo by zero
+Kesalahan 3 (baris 3-4) P, K=200: IndexError: list index out of range

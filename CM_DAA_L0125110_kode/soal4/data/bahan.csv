@@ -1,0 +1,16 @@
+id,nama,kelompok,harga_rp_per_kg,sumber_harga,nama_tkpi,energi_kkal,protein_g,lemak_g,kh_g,serat_g,bdd_persen,porsi_g,catatan
+P1,Beras C4 Biasa,Makanan Pokok,13944,BPS Kota Surakarta Feb 2025,"Beras giling, mentah",357,8.4,1.7,77.1,0.2,100,40;50;75;100,porsi = berat beras mentah
+P2,Beras C4 Super,Makanan Pokok,15611,BPS Kota Surakarta Feb 2025,"Beras giling, mentah",357,8.4,1.7,77.1,0.2,100,40;50;75;100,porsi = berat beras mentah
+P3,Beras Menthik,Makanan Pokok,17500,BPS Kota Surakarta Feb 2025,"Beras giling, mentah",357,8.4,1.7,77.1,0.2,100,40;50;75;100,porsi = berat beras mentah
+P4,Beras Rojolele,Makanan Pokok,18000,BPS Kota Surakarta Feb 2025,"Beras giling var rojolele, mentah",357,8.4,1.7,77.1,0.2,100,40;50;75;100,porsi = berat beras mentah
+P5,Beras SPHP Medium,Makanan Pokok,12020,BPS Kota Surakarta Feb 2025,"Beras giling, mentah",357,8.4,1.7,77.1,0.2,100,40;50;75;100,porsi = berat beras mentah
+H1,Daging Ayam Ras,Lauk Hewani,34083,BPS Kota Surakarta Feb 2025,"Ayam, daging, segar",298,18.2,25.0,0.0,0.0,58,50;70;100;125,harga ayam ras tanpa jerohan; porsi = berat beli
+H2,Daging Sapi,Lauk Hewani,130000,BPS Kota Surakarta Feb 2025,"Daging sapi, segar",201,18.8,14.0,0.0,0.0,100,25;35;50;75,harga daging sapi biasa
+H3,Telur Ayam Ras,Lauk Hewani,26535,BPS Kota Surakarta Feb 2025,"Telur ayam ras, segar",154,12.4,10.8,0.7,0.0,89,30;60;120,30 g = ½ butir; 60 g = 1 butir; 120 g = 2 butir (berat beli)
+N1,Tahu,Lauk Nabati,11432,BPS Rata-rata Nasional Feb 2025,"Tahu, mentah",80,10.9,4.7,0.8,0.1,100,50;75;100;150,tempe tidak tercakup kedua publikasi BPS
+S1,Bayam,Sayur,13966,BPS Rata-rata Nasional Feb 2025,"Bayam, segar",16,0.9,0.4,2.9,0.7,71,50;75;100;150,porsi = berat beli
+S2,Kangkung,Sayur,12035,BPS Rata-rata Nasional Feb 2025,"Kangkung, segar",28,3.4,0.7,3.9,2.0,70,50;75;100;150,porsi = berat beli
+S3,Wortel,Sayur,19313,BPS Rata-rata Nasional Feb 2025,"Wortel, segar",36,1.0,0.6,7.9,1.0,88,50;75;100;150,porsi = berat beli
+B1,Pepaya,Buah,11430,BPS Rata-rata Nasional Feb 2025,"Pepaya, segar",46,0.5,0.1,12.2,1.6,75,50;75;100;150,porsi = berat beli
+B2,Pisang,Buah,16072,BPS Rata-rata Nasional Feb 2025,"Pisang ambon, segar",108,1.0,0.8,24.3,2.0,75,50;75;100;150,porsi = berat beli
+B3,Semangka,Buah,11970,BPS Rata-rata Nasional Feb 2025,"Semangka, segar",28,0.5,0.2,6.9,0.4,46,50;75;100;150,porsi = berat beli

@@ -1,0 +1,113 @@
+Matriks ongkos:
+  a |  10   9  13   9
+  b |  12   2  14  12
+  c |  10  12   3   5
+  d |  12   3  12  13
+Simpul 1 (akar): reduksi baris [('a', 9), ('b', 2), ('c', 3), ('d', 3)], kolom [(1, 1)], r = 18, ĉ = 18
+  a |   0   0   4   0
+  b |   9   0  12  10
+  c |   6   9   0   2
+  d |   8   0   9  10
+
+Ekspansi simpul-E 1 (ĉ = 18), menetapkan kelas untuk asisten a
+  Simpul 2: a->K1; A(a,1) = 0; reduksi baris [], kolom [(4, 2)], r = 2; ĉ = 18 + 0 + 2 = 20
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   0  12   8
+  c |   ∞   9   0   0
+  d |   ∞   0   9   8
+  Simpul 3: a->K2; A(a,2) = 0; reduksi baris [('b', 9), ('d', 8)], kolom [(4, 1)], r = 18; ĉ = 18 + 0 + 18 = 36
+  a |   ∞   ∞   ∞   ∞
+  b |   0   ∞   3   0
+  c |   6   ∞   0   1
+  d |   0   ∞   1   1
+  Simpul 4: a->K3; A(a,3) = 4; reduksi baris [('c', 2)], kolom [(1, 4)], r = 6; ĉ = 18 + 4 + 6 = 28
+  a |   ∞   ∞   ∞   ∞
+  b |   5   0   ∞  10
+  c |   0   7   ∞   0
+  d |   4   0   ∞  10
+  Simpul 5: a->K4; A(a,4) = 0; reduksi baris [], kolom [(1, 6)], r = 6; ĉ = 18 + 0 + 6 = 24
+  a |   ∞   ∞   ∞   ∞
+  b |   3   0  12   ∞
+  c |   0   9   0   ∞
+  d |   2   0   9   ∞
+  simpul hidup: [(20, 2), (24, 5), (28, 4), (36, 3)]
+
+Ekspansi simpul-E 2 (ĉ = 20), menetapkan kelas untuk asisten b
+  Simpul 6: b->K2; A(b,2) = 0; reduksi baris [('d', 8)], kolom [], r = 8; ĉ = 20 + 0 + 8 = 28
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   ∞   ∞   0   0
+  d |   ∞   ∞   1   0
+  Simpul 7: b->K3; A(b,3) = 12; reduksi baris [], kolom [], r = 0; ĉ = 20 + 12 + 0 = 32
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   ∞   9   ∞   0
+  d |   ∞   0   ∞   8
+  Simpul 8: b->K4; A(b,4) = 8; reduksi baris [], kolom [], r = 0; ĉ = 20 + 8 + 0 = 28
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   ∞   9   0   ∞
+  d |   ∞   0   9   ∞
+  simpul hidup: [(24, 5), (28, 4), (28, 6), (28, 8), (32, 7), (36, 3)]
+
+Ekspansi simpul-E 5 (ĉ = 24), menetapkan kelas untuk asisten b
+  Simpul 9: b->K1; A(b,1) = 3; reduksi baris [], kolom [], r = 0; ĉ = 24 + 3 + 0 = 27
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   ∞   9   0   ∞
+  d |   ∞   0   9   ∞
+  Simpul 10: b->K2; A(b,2) = 0; reduksi baris [('d', 2)], kolom [], r = 2; ĉ = 24 + 0 + 2 = 26
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   0   ∞   0   ∞
+  d |   0   ∞   7   ∞
+  Simpul 11: b->K3; A(b,3) = 12; reduksi baris [], kolom [], r = 0; ĉ = 24 + 12 + 0 = 36
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   0   9   ∞   ∞
+  d |   2   0   ∞   ∞
+  simpul hidup: [(26, 10), (27, 9), (28, 4), (28, 6), (28, 8), (32, 7), (36, 3), (36, 11)]
+
+Ekspansi simpul-E 10 (ĉ = 26), menetapkan kelas untuk asisten c
+  Simpul 12: c->K1; A(c,1) = 0; reduksi baris [('d', 7)], kolom [], r = 7; ĉ = 26 + 0 + 7 = 33
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   ∞   ∞   ∞   ∞
+  d |   ∞   ∞   0   ∞
+  Simpul 13: c->K3; A(c,3) = 0; reduksi baris [], kolom [], r = 0; ĉ = 26 + 0 + 0 = 26
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   ∞   ∞   ∞   ∞
+  d |   0   ∞   ∞   ∞
+  simpul hidup: [(26, 13), (27, 9), (28, 4), (28, 6), (28, 8), (32, 7), (33, 12), (36, 3), (36, 11)]
+
+Ekspansi simpul-E 13 (ĉ = 26), menetapkan kelas untuk asisten d
+  Simpul 14: d->K1; A(d,1) = 0; reduksi baris [], kolom [], r = 0; ĉ = 26 + 0 + 0 = 26
+  a |   ∞   ∞   ∞   ∞
+  b |   ∞   ∞   ∞   ∞
+  c |   ∞   ∞   ∞   ∞
+  d |   ∞   ∞   ∞   ∞
+  simpul hidup: [(26, 14), (27, 9), (28, 4), (28, 6), (28, 8), (32, 7), (33, 12), (36, 3), (36, 11)]
+Simpul-E terpilih = simpul 14 (daun) -> berhenti
+
+Penugasan B&B: a->K4, b->K2, c->K3, d->K1 total = 26, simpul dibangkitkan = 14, simpul diekspansi = [1, 2, 5, 10, 13]
+
+Program dinamis f(k,S):
+  f(5,{}) = 0 (basis)
+  f(4,{1}) [asisten d] = 12, j* = K1   (K1:12+0=12)
+  f(4,{2}) [asisten d] = 3, j* = K2   (K2:3+0=3)
+  f(4,{3}) [asisten d] = 12, j* = K3   (K3:12+0=12)
+  f(4,{4}) [asisten d] = 13, j* = K4   (K4:13+0=13)
+  f(3,{1,2}) [asisten c] = 13, j* = K1   (K1:10+3=13, K2:12+12=24)
+  f(3,{1,3}) [asisten c] = 15, j* = K3   (K1:10+12=22, K3:3+12=15)
+  f(3,{2,3}) [asisten c] = 6, j* = K3   (K2:12+12=24, K3:3+3=6)
+  f(3,{1,4}) [asisten c] = 17, j* = K4   (K1:10+13=23, K4:5+12=17)
+  f(3,{2,4}) [asisten c] = 8, j* = K4   (K2:12+13=25, K4:5+3=8)
+  f(3,{3,4}) [asisten c] = 16, j* = K3   (K3:3+13=16, K4:5+12=17)
+  f(2,{1,2,3}) [asisten b] = 17, j* = K2   (K1:12+6=18, K2:2+15=17, K3:14+13=27)
+  f(2,{1,2,4}) [asisten b] = 19, j* = K2   (K1:12+8=20, K2:2+17=19, K4:12+13=25)
+  f(2,{1,3,4}) [asisten b] = 27, j* = K4   (K1:12+16=28, K3:14+17=31, K4:12+15=27)
+  f(2,{2,3,4}) [asisten b] = 18, j* = K2   (K2:2+16=18, K3:14+8=22, K4:12+6=18)
+  f(1,{1,2,3,4}) [asisten a] = 26, j* = K4   (K1:10+18=28, K2:9+27=36, K3:13+19=32, K4:9+17=26)
+Rekonstruksi DP: a->K4, b->K2, c->K3, d->K1 total = 26
+Brute force: 24 permutasi, optimum = 26 solusi optimum: ['a->K4, b->K2, c->K3, d->K1']

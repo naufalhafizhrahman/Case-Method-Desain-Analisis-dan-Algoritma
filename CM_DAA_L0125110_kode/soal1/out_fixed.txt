@@ -1,0 +1,9 @@
+cari   19 di P        -> indeks  1 (posisi ke-2)  benar=True
+cari   11 di Q        -> indeks  6 (posisi ke-7)  benar=True
+cari   50 di P        -> indeks -1 (tidak ada)  benar=True
+cari   10 di Q        -> indeks -1 (tidak ada)  benar=True
+cari  200 di P        -> indeks -1 (tidak ada)  benar=True
+cari    1 di P        -> indeks -1 (tidak ada)  benar=True
+cari    7 di [7]      -> indeks  0 (posisi ke-1)  benar=True
+cari    5 di [5,5,5]  -> indeks  0 (posisi ke-1)  benar=True
+uji acak 20000 kasus (termasuk duplikat dan nilai di luar rentang): semua benar

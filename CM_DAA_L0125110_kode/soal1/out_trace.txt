@@ -1,0 +1,32 @@
+Binary search KP = 19 pada P
+langkah   i   j  mid  A(mid)  keputusan
+      1   1  12    6      48  A(mid) > K, j <- 5
+      2   1   5    3      27  A(mid) > K, j <- 2
+      3   1   2    1      12  A(mid) < K, i <- 2
+      4   2   2    2      19  A(mid) = K, ketemu
+idx = 2, jumlah probe = 4
+
+Interpolation search KP = 19 pada P
+langkah   i   j  mid  A(mid)  keputusan
+      1   1  12    1      12  A(mid) < K, i <- 2
+      2   2  12    2      19  A(mid) = K, ketemu
+idx = 2, jumlah probe = 2
+
+Binary search KQ = 11 pada Q
+langkah   i   j  mid  A(mid)  keputusan
+      1   1  12    6       9  A(mid) < K, i <- 7
+      2   7  12    9      14  A(mid) > K, j <- 8
+      3   7   8    7      11  A(mid) = K, ketemu
+idx = 7, jumlah probe = 3
+
+Interpolation search KQ = 11 pada Q
+langkah   i   j  mid  A(mid)  keputusan
+      1   1  12    1       2  A(mid) < K, i <- 2
+      2   2  12    2       3  A(mid) < K, i <- 3
+      3   3  12    3       5  A(mid) < K, i <- 4
+      4   4  12    4       6  A(mid) < K, i <- 5
+      5   5  12    5       8  A(mid) < K, i <- 6
+      6   6  12    6       9  A(mid) < K, i <- 7
+      7   7  12    7      11  A(mid) = K, ketemu
+idx = 7, jumlah probe = 7
+

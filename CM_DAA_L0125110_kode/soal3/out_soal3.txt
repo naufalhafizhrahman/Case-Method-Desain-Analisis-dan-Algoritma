@@ -1,0 +1,57 @@
+=== UCS ===
+ 1. simpul-E: S-0              anak: AS-5, BS-9
+    simpul hidup: AS-5, BS-9
+ 2. simpul-E: AS-5             anak: CSA-8, DSA-16
+    simpul hidup: CSA-8, BS-9, DSA-16
+ 3. simpul-E: CSA-8            anak: ESAC-12, TSAC-19
+    simpul hidup: BS-9, ESAC-12, DSA-16, TSAC-19
+ 4. simpul-E: BS-9             anak: DSB-19, TSB-15
+    simpul hidup: ESAC-12, TSB-15, DSA-16, TSAC-19, DSB-19
+ 5. simpul-E: ESAC-12          anak: DSACE-23, TSACE-18
+    simpul hidup: TSB-15, DSA-16, TSACE-18, TSAC-19, DSB-19, DSACE-23
+ 6. simpul-E: TSB-15           anak: T diambil -> solusi
+    simpul hidup: DSA-16, TSACE-18, TSAC-19, DSB-19, DSACE-23
+Rute UCS: S -> B -> T, waktu = 15 menit, simpul diekspansi = 5
+
+=== A* ===
+ 1. simpul-E: S-0 (f=12)       anak: AS-5/15, BS-9/24
+    simpul hidup: AS-5/15, BS-9/24
+ 2. simpul-E: AS-5 (f=15)      anak: CSA-8/16, DSA-16/30
+    simpul hidup: CSA-8/16, BS-9/24, DSA-16/30
+ 3. simpul-E: CSA-8 (f=16)     anak: ESAC-12/17, TSAC-19/19
+    simpul hidup: ESAC-12/17, TSAC-19/19, BS-9/24, DSA-16/30
+ 4. simpul-E: ESAC-12 (f=17)   anak: DSACE-23/37, TSACE-18/18
+    simpul hidup: TSACE-18/18, TSAC-19/19, BS-9/24, DSA-16/30, DSACE-23/37
+ 5. simpul-E: TSACE-18 (f=18)  anak: T diambil -> solusi
+    simpul hidup: TSAC-19/19, BS-9/24, DSA-16/30, DSACE-23/37
+Rute A*: S -> A -> C -> E -> T, waktu = 18 menit, simpul diekspansi = 4
+
+h*(n): {'S': 15, 'A': 13, 'B': 6, 'C': 10, 'D': 16, 'E': 6, 'T': 0}
+admissible per simpul: {'S': True, 'A': True, 'B': False, 'C': True, 'D': True, 'E': True, 'T': True}
+
+h*(B) untuk setiap d3 dan h* lainnya:
+  d3=0: tol= 4, h*={'S': 13, 'A': 13, 'B': 4, 'C': 10, 'D': 14, 'E': 6, 'T': 0}, tidak admissible di ['B'], A*: SACET-18 (4 ekspansi), UCS: SBT-13 (5 ekspansi)
+  d3=1: tol= 6, h*={'S': 15, 'A': 13, 'B': 6, 'C': 10, 'D': 16, 'E': 6, 'T': 0}, tidak admissible di ['B'], A*: SACET-18 (4 ekspansi), UCS: SBT-15 (5 ekspansi)
+  d3=2: tol= 8, h*={'S': 17, 'A': 13, 'B': 8, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di ['B'], A*: SACET-18 (4 ekspansi), UCS: SBT-17 (6 ekspansi)
+  d3=3: tol=10, h*={'S': 18, 'A': 13, 'B': 10, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di ['B'], A*: SACET-18 (4 ekspansi), UCS: SACET-18 (6 ekspansi)
+  d3=4: tol=12, h*={'S': 18, 'A': 13, 'B': 12, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di ['B'], A*: SACET-18 (4 ekspansi), UCS: SACET-18 (6 ekspansi)
+  d3=5: tol=14, h*={'S': 18, 'A': 13, 'B': 14, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di ['B'], A*: SACET-18 (4 ekspansi), UCS: SACET-18 (6 ekspansi)
+  d3=6: tol=16, h*={'S': 18, 'A': 13, 'B': 16, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di [], A*: SACET-18 (4 ekspansi), UCS: SACET-18 (6 ekspansi)
+  d3=7: tol=18, h*={'S': 18, 'A': 13, 'B': 18, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di [], A*: SACET-18 (4 ekspansi), UCS: SACET-18 (6 ekspansi)
+  d3=8: tol=20, h*={'S': 18, 'A': 13, 'B': 20, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di [], A*: SACET-18 (4 ekspansi), UCS: SACET-18 (6 ekspansi)
+  d3=9: tol=22, h*={'S': 18, 'A': 13, 'B': 22, 'C': 10, 'D': 17, 'E': 6, 'T': 0}, tidak admissible di [], A*: SACET-18 (4 ekspansi), UCS: SACET-18 (6 ekspansi)
+
+A* dengan usulan h(B) = 4:
+--- d3=1, admissible=True, konsisten=True
+=== A* ===
+ 1. simpul-E: S-0 (f=12)       anak: AS-5/15, BS-9/13
+    simpul hidup: BS-9/13, AS-5/15
+ 2. simpul-E: BS-9 (f=13)      anak: DSB-19/33, TSB-15/15
+    simpul hidup: AS-5/15, TSB-15/15, DSB-19/33
+ 3. simpul-E: AS-5 (f=15)      anak: CSA-8/16, DSA-16/30
+    simpul hidup: TSB-15/15, CSA-8/16, DSA-16/30, DSB-19/33
+ 4. simpul-E: TSB-15 (f=15)    anak: T diambil -> solusi
+    simpul hidup: CSA-8/16, DSA-16/30, DSB-19/33
+  A*: S -> B -> T, waktu = 15, ekspansi = 3
+--- d3=9, admissible=True, konsisten=True
+  A*: S -> A -> C -> E -> T, waktu = 18, ekspansi = 5
